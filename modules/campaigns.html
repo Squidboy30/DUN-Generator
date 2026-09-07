@@ -3478,6 +3478,7 @@ function applyGeneratedCampaign(gen) {
 
 init();
 if (location.hash === '#new') { try { newCampaign(); } catch(e){} }
+if (location.hash === '#play') { try { switchTab('campaigns'); } catch(e){} }
 renderNodes();
 window.addEventListener('resize', function() {
   renderMapPins();
