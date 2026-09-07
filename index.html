@@ -7,19 +7,19 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0;}
-body{background:#0a0806;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;}
-.home-title{font-family:'Cinzel',serif;font-size:32px;color:#e3cfaf;letter-spacing:5px;margin-bottom:10px;text-align:center;}
-.home-sub{font-family:'Cinzel',serif;font-size:14px;color:#c0a586;letter-spacing:3px;margin-bottom:64px;text-align:center;}
+body{background:#0a0806;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;padding:30px 16px;}
+.home-title{font-family:'Cinzel',serif;font-size:34px;color:#e3cfaf;letter-spacing:5px;margin-bottom:10px;text-align:center;}
+.home-sub{font-family:'Cinzel',serif;font-size:15px;color:#c0a586;letter-spacing:3px;margin-bottom:60px;text-align:center;}
 .home-options{display:flex;border:1px solid #7a6040;flex-wrap:wrap;justify-content:center;}
-.home-btn{font-family:'Cinzel',serif;padding:40px 52px;background:#0e0b07;color:#e3cfaf;cursor:pointer;transition:all .2s;border:none;text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:16px;min-width:270px;border-right:1px solid #7a6040;}
+.home-btn{font-family:'Cinzel',serif;padding:44px 56px;background:#0e0b07;color:#e3cfaf;cursor:pointer;transition:all .2s;border:none;text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:16px;min-width:280px;border-right:1px solid #7a6040;}
 .home-btn:last-child{border-right:none;}
 .home-btn:hover{background:#1a1410;}
-.btn-icon{font-size:48px;transition:transform .2s;}
+.btn-icon{font-size:52px;transition:transform .2s;}
 .home-btn:hover .btn-icon{transform:scale(1.08);}
-.btn-label{font-size:16px;letter-spacing:3px;}
-.btn-desc{font-size:15px;color:#e3cfaf;font-family:'Crimson Text',serif;font-style:italic;max-width:190px;text-align:center;line-height:1.6;}
+.btn-label{font-size:19px;letter-spacing:3px;}
+.btn-desc{font-size:16px;color:#e3cfaf;font-family:'Crimson Text',serif;font-style:italic;max-width:210px;text-align:center;line-height:1.6;}
 .home-ver{position:fixed;bottom:18px;font-family:'Cinzel',serif;font-size:14px;color:#a9936d;letter-spacing:3px;}
-.kofi-wrap{margin-top:40px;text-align:center;}
+.kofi-wrap{margin-top:44px;text-align:center;}
 .kofi-btn{display:inline-flex;align-items:center;gap:10px;font-family:'Cinzel',serif;font-size:14px;letter-spacing:2px;color:#e3cfaf;border:1px solid #7a6040;padding:12px 24px;text-decoration:none;transition:all .2s;background:#0e0b07;}
 .kofi-btn:hover{border-color:#c8a060;background:#1a1410;color:#f8ecd4;}
 .kofi-btn span.kofi-icon{font-size:18px;}
@@ -30,35 +30,20 @@ body{background:#0a0806;display:flex;flex-direction:column;align-items:center;ju
 <div class="home-title">&#9876; DUNGEON UNIVERSALIS</div>
 <div class="home-sub">QUEST SYSTEM · TILE CATALOGUE · DUNGEON BUILDER</div>
 <div class="home-options">
-  <a class="home-btn" href="modules/generator.html">
-    <span class="btn-icon">&#9956;</span>
-    <span class="btn-label">DUNGEON GENERATOR</span>
-    <span class="btn-desc">Randomly generate quest dungeons with fog of war and missions</span>
+  <a class="home-btn" href="modules/oneshot.html">
+    <span class="btn-icon">&#127922;</span>
+    <span class="btn-label">ONE SHOT</span>
+    <span class="btn-desc">Jump into a single dungeon crawl from a mission or a custom dungeon</span>
   </a>
-  <a class="home-btn" href="modules/inventory.html">
+  <a class="home-btn" href="modules/play-menu.html">
     <span class="btn-icon">&#128220;</span>
-    <span class="btn-label">TILE INVENTORY</span>
-    <span class="btn-desc">Browse all tiles grouped by setting and theme with full images</span>
+    <span class="btn-label">PLAY CAMPAIGN</span>
+    <span class="btn-desc">Continue a saga of chained dungeons and manage your party of heroes</span>
   </a>
-  <a class="home-btn" href="modules/builder.html">
-    <span class="btn-icon">&#127959;</span>
-    <span class="btn-label">DUNGEON BUILDER</span>
-    <span class="btn-desc">Place tiles to design your own dungeon, then play with fog of war</span>
-  </a>
-  <a class="home-btn" href="modules/custom.html">
-    <span class="btn-icon">&#9876;</span>
-    <span class="btn-label">CUSTOM DUNGEONS</span>
-    <span class="btn-desc">Play your saved builder dungeons or run a full custom campaign</span>
-  </a>
-  <a class="home-btn" href="modules/campaign-menu.html">
-    <span class="btn-icon">&#128220;</span>
-    <span class="btn-label">CAMPAIGNS</span>
-    <span class="btn-desc">Design multi-dungeon campaigns, chain missions and manage your heroes</span>
-  </a>
-  <a class="home-btn" href="modules/party.html">
-    <span class="btn-icon">&#9876;</span>
-    <span class="btn-label">PARTY MANAGER</span>
-    <span class="btn-desc">Create heroes, spend development points, track XP and quest status</span>
+  <a class="home-btn" href="modules/designer.html">
+    <span class="btn-icon">&#128736;</span>
+    <span class="btn-label">DESIGNER</span>
+    <span class="btn-desc">Build campaigns and dungeons, and browse the full tile inventory</span>
   </a>
 </div>
 <div class="kofi-wrap">

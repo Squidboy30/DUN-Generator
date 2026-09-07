@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>One Shot — Dungeon Universalis</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:#0a0806;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;padding:30px 16px;}
+.home-title{font-family:'Cinzel',serif;font-size:34px;color:#f6ead7;letter-spacing:5px;margin-bottom:10px;text-align:center;}
+.home-sub{font-family:'Cinzel',serif;font-size:17px;color:#dfccb3;letter-spacing:3px;margin-bottom:54px;text-align:center;}
+.home-options{display:flex;border:1px solid #7a6040;flex-wrap:wrap;justify-content:center;}
+.home-btn{font-family:'Cinzel',serif;padding:40px 52px;background:#0e0b07;color:#f6ead7;cursor:pointer;transition:all .2s;border:none;text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:16px;min-width:270px;border-right:1px solid #7a6040;}
+.home-btn:last-child{border-right:none;}
+.home-btn:hover{background:#1a1410;}
+.btn-icon{font-size:48px;transition:transform .2s;}
+.home-btn:hover .btn-icon{transform:scale(1.08);}
+.btn-label{font-size:19px;letter-spacing:3px;}
+.btn-desc{font-size:17px;color:#efe0ca;font-family:'Crimson Text',serif;font-style:italic;max-width:200px;text-align:center;line-height:1.6;}
+.back{font-family:'Cinzel',serif;font-size:16px;letter-spacing:2px;color:#dfccb3;text-decoration:none;margin-top:44px;border:1px solid #7a6040;padding:11px 26px;transition:all .2s;background:#0e0b07;}
+.back:hover{color:#f8ecd4;border-color:#c8a060;}
+</style>
+</head>
+<body>
+<div class="home-title">&#127922; ONE SHOT</div>
+<div class="home-sub">A SINGLE DUNGEON CRAWL</div>
+<div class="home-options">
+  <a class="home-btn" href="generator.html">
+    <span class="btn-icon">&#9956;</span>
+    <span class="btn-label">MISSIONS</span>
+    <span class="btn-desc">Randomly generate a quest dungeon for a chosen mission and explore it with fog of war</span>
+  </a>
+  <a class="home-btn" href="custom.html">
+    <span class="btn-icon">&#9876;</span>
+    <span class="btn-label">CUSTOM DUNGEONS</span>
+    <span class="btn-desc">Play one of your saved builder dungeons as a standalone crawl</span>
+  </a>
+</div>
+<a class="back" href="../index.html">&#8592; BACK TO MAIN MENU</a>
+</body>
+</html>
