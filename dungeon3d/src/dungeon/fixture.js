@@ -14,3 +14,10 @@ export const fixture = {
   ],
   heroPos: { gx:11, gy:14 },
 }
+
+/* Stand-in party, used when party.html storage is empty (development only). */
+export const fixtureParty = [
+  { name: 'Hallan',  raceId: '10' },
+  { name: 'Aerith',  raceId: '11' },
+  { name: 'Borin',   raceId: '7'  },
+]

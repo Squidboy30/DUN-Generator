@@ -1,0 +1,130 @@
+{
+"1": {
+"card": 8,
+"name": "Amphibians"
+},
+"10": {
+"card": 1,
+"name": "Humans"
+},
+"11": {
+"card": 2,
+"name": "Elves"
+},
+"12": {
+"card": 7,
+"name": "Dark Elves"
+},
+"13": {
+"card": 17,
+"name": "Halflings"
+},
+"14": {
+"card": 20,
+"name": "Orcs"
+},
+"15": {
+"card": 21,
+"name": "Ratfolk"
+},
+"17": {
+"card": 11,
+"name": "Centaurs"
+},
+"18": {
+"card": 24,
+"name": "Vampires"
+},
+"19": {
+"card": 28,
+"name": "Treefolk"
+},
+"2": {
+"card": 9,
+"name": "Dogfolk"
+},
+"20": {
+"card": 10,
+"name": "Celestials"
+},
+"21": {
+"card": 29,
+"name": "Cyclops"
+},
+"22": {
+"card": 15,
+"name": "Beastmen"
+},
+"23": {
+"card": 16,
+"name": "Infernals"
+},
+"24": {
+"card": 30,
+"name": "Birdfolk"
+},
+"28": {
+"card": 31,
+"name": "Renegade Dwarves"
+},
+"30": {
+"card": 38,
+"name": "Mumaks"
+},
+"32": {
+"card": 34,
+"name": "Aranhaiks"
+},
+"33": {
+"card": 37,
+"name": "Kobolds"
+},
+"34": {
+"card": 41,
+"name": "Zombies"
+},
+"35": {
+"card": 32,
+"name": "Iron Souls"
+},
+"36": {
+"card": 40,
+"name": "Half-Elves"
+},
+"37": {
+"card": 19,
+"name": "Ogres"
+},
+"38": {
+"card": 18,
+"name": "Minotaurs"
+},
+"41": {
+"card": 39,
+"name": "The Soulless"
+},
+"42": {
+"card": 33,
+"name": "Fairies"
+},
+"43": {
+"card": 35,
+"name": "Devastators"
+},
+"44": {
+"card": 36,
+"name": "Draconians"
+},
+"7": {
+"card": 12,
+"name": "Dwarves"
+},
+"8": {
+"card": 13,
+"name": "Catfolk"
+},
+"9": {
+"card": 14,
+"name": "Goblins"
+}
+}

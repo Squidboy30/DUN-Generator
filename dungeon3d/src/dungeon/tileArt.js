@@ -46,3 +46,29 @@ export function openingsFor (p, connections) {
   }
   return out
 }
+
+/* Door placements in world coords, derived from connections[].
+   recordConn() puts the edge coordinate in ex for E/W and in ey for N/S,
+   with the other value being the slot along that edge. */
+export function doorPlacements (placed, connections) {
+  const byId = new Map(placed.map(p => [p.id, p]))
+  const out = []
+  connections.forEach((c, i) => {
+    const from = byId.get(c.fromId)
+    const to = byId.get(c.toId)
+    if (!from) return
+    const [w] = footprint(from)
+    const wide = c.door === 'double-door' ? 2 : 1
+    const vertical = c.ex === from.gx || c.ex === from.gx + w
+    out.push({
+      key: `d${i}`,
+      vertical,
+      wide,
+      type: c.door || 'single-door',
+      x: vertical ? c.ex : c.ex + wide / 2,
+      z: vertical ? c.ey + wide / 2 : c.ey,
+      lit: !!(from.revealed || (to && to.revealed)),
+    })
+  })
+  return out
+}

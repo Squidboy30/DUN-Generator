@@ -784,6 +784,7 @@ function newDungeon(){
   addLog('Dungeon ready: '+(placed.length-1)+' sections.','li');
   updateStats(); showTileInfo(null);
   // fitDungeon + draw is deferred by callers to allow canvas reflow
+  saveDungeon3D();
 }
 
 /* ── placeElements ─────────────────────────────────────
@@ -903,6 +904,32 @@ function revealTile(pl) {
   updateStats();
   draw();
   showTileInfo(pl);
+  saveDungeon3D();
+}
+
+/* ── 3D handoff ─────────────────────────────────────────
+   Mirrors the current dungeon into localStorage for modules/dungeon3d.
+   Additive: nothing here changes generation or the 2D canvas.
+   ──────────────────────────────────────────────────── */
+function saveDungeon3D(){
+  try{
+    localStorage.setItem('dun_dungeon3d', JSON.stringify({
+      seed: seed,
+      savedAt: Date.now(),
+      heroPos: heroPos,
+      placed: placed.map(function(p){
+        return { id:p.id, gx:p.gx, gy:p.gy, w:p.w, h:p.h, rot:p.rot||0,
+                 revealed:!!p.revealed, isBoss:!!p.isBoss,
+                 entities:p.entities||[],
+                 tile:{ id:p.tile.id, name:p.tile.name, sz:p.tile.sz,
+                        type:p.tile.type, theme:p.tile.theme,
+                        special:p.tile.special||'' } };
+      }),
+      connections: connections.map(function(c){
+        return { fromId:c.fromId, toId:c.toId, door:c.door, ex:c.ex, ey:c.ey };
+      })
+    }));
+  }catch(e){ /* quota or private mode — the 2D view is unaffected */ }
 }
 
 function getConnectionsFrom(id) {
