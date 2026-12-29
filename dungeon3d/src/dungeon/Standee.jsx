@@ -11,11 +11,14 @@ const BASE_R = (BASE_MM / SQUARE_MM) / 2   // 0.5
 const BASE_THICK = 0.055
 const FIG_MM = 30                          // standee height above the base
 const FIG_H = FIG_MM / SQUARE_MM           // 1.2
-const FIG_ASPECT = 107 / 222               // extracted figure crop
+
 
 export default function Standee ({ x, z, url, tint = '#b9985e' }) {
   const shared = useTexture(url)
   const tex = useMemo(() => shared.clone(), [shared])
+  // each cut-out is trimmed to its own alpha bounds, so take the ratio from
+  // the image rather than assuming a fixed crop
+  const aspect = shared.image ? shared.image.width / shared.image.height : 0.5
 
   useLayoutEffect(() => {
     tex.colorSpace = THREE.SRGBColorSpace
@@ -37,7 +40,7 @@ export default function Standee ({ x, z, url, tint = '#b9985e' }) {
 
       <Billboard position={[0, BASE_THICK + FIG_H / 2, 0]}>
         <mesh castShadow>
-          <planeGeometry args={[FIG_H * FIG_ASPECT, FIG_H]} />
+          <planeGeometry args={[FIG_H * aspect, FIG_H]} />
           <meshStandardMaterial
             map={tex}
             transparent
