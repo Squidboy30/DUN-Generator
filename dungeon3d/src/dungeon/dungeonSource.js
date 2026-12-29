@@ -3,7 +3,7 @@ import raceCards from './raceCards.json'
 import { INLINE_CARDS } from './inlineTiles.js'
 
 const DUNGEON_KEY = 'dun_dungeon3d'
-const CARD_BASE = import.meta.env.DEV ? '/cards/' : '../../src/cards/'
+const FIGURE_BASE = import.meta.env.DEV ? '/figures/races/' : '../../src/figures/races/'
 
 const read = k => { try { return JSON.parse(localStorage.getItem(k) || 'null') } catch { return null } }
 
@@ -36,10 +36,9 @@ export function loadParty () {
     .filter(h => h.url)
 }
 
+/* The figure cut from the race card (see dungeon3d/tools/extract_figures.py). */
 function heroFace (h) {
-  if (h.portraitCustom) return h.portraitCustom
-  if (h.portraitUrl) return h.portraitUrl
   const r = raceCards[String(h.raceId)]
   if (!r) return null
-  return INLINE_CARDS[`races/${r.card}`] || `${CARD_BASE}races/${r.card}.jpg`
+  return INLINE_CARDS[`races/${r.card}`] || `${FIGURE_BASE}${r.card}.png`
 }

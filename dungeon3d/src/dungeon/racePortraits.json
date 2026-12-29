@@ -1,0 +1,379 @@
+{
+"1": {
+"caster": [
+"anfibio2.png"
+],
+"explorer": [
+"anfibio3.png"
+],
+"fighter": [
+"anfibio.png",
+"anfibio2.png"
+]
+},
+"10": {
+"caster": [
+"humano2.png",
+"humano8.png",
+"humano10.png",
+"humano15.png",
+"humano16.png"
+],
+"explorer": [
+"humano3.png",
+"humano13.png",
+"humano17.png",
+"humano22.png"
+],
+"fighter": [
+"humano4.png",
+"humano25.png",
+"humano28.png",
+"humano45.png"
+]
+},
+"11": {
+"caster": [
+"elfo2.png",
+"elfo6.png"
+],
+"explorer": [
+"elfo2.png",
+"elfo6.png"
+],
+"fighter": [
+"elfo3.png",
+"elfo4.png"
+]
+},
+"12": {
+"caster": [
+"elfooscuro.png"
+],
+"explorer": [
+"elfooscuro5.png"
+],
+"fighter": [
+"elfooscuro.png",
+"elfooscuro3.png",
+"elfooscuro4.png"
+]
+},
+"13": {
+"caster": [
+"mediano2.png"
+],
+"explorer": [
+"mediano3.png",
+"mediano4.png"
+],
+"fighter": [
+"mediano.png",
+"mediano2.png"
+]
+},
+"14": {
+"caster": [
+"orco6.png"
+],
+"explorer": [
+"orco2.png",
+"orco5.png"
+],
+"fighter": [
+"orco2.png",
+"orco5.png",
+"orco6.png",
+"orco7.png",
+"orco8.png"
+]
+},
+"15": {
+"caster": [
+"ratido2.png"
+],
+"explorer": [
+"ratido.png",
+"ratido2.png"
+],
+"fighter": [
+"ratido.png",
+"ratido2.png"
+]
+},
+"17": {
+"caster": [
+"centauro.png"
+],
+"explorer": [
+"centauro2.png"
+],
+"fighter": [
+"centauro.png",
+"centauro2.png"
+]
+},
+"18": {
+"caster": [
+"vampiro.png"
+],
+"explorer": [
+"vampiro.png"
+],
+"fighter": [
+"vampiro.png"
+]
+},
+"19": {
+"caster": [
+"arboreo.png"
+],
+"explorer": [
+"arboreo2.png"
+],
+"fighter": [
+"arboreo.png",
+"arboreo2.png"
+]
+},
+"2": {
+"caster": [
+"canido.png"
+],
+"explorer": [
+"canido4.png"
+],
+"fighter": [
+"canido.png",
+"canido2.png"
+]
+},
+"20": {
+"caster": [
+"celestial.png"
+],
+"explorer": [
+"celestial.png"
+],
+"fighter": [
+"celestial.png"
+]
+},
+"21": {
+"caster": [
+"ogro.png"
+],
+"explorer": [
+"ogro.png"
+],
+"fighter": [
+"ogro.png"
+]
+},
+"22": {
+"caster": [
+"hombrebestia.png"
+],
+"explorer": [
+"hombrebestia.png"
+],
+"fighter": [
+"hombrebestia.png"
+]
+},
+"23": {
+"caster": [
+"infernal2.png"
+],
+"explorer": [
+"infernal3.png"
+],
+"fighter": [
+"infernal.png",
+"infernal2.png",
+"infernal3.png",
+"infernal4.png"
+]
+},
+"24": {
+"caster": [
+"hombrepajaro.png"
+],
+"explorer": [
+"hombrepajaro2.png"
+],
+"fighter": [
+"hombrepajaro.png",
+"hombrepajaro2.png"
+]
+},
+"27": {
+"caster": [
+"mediano2.png"
+],
+"explorer": [
+"mediano3.png"
+],
+"fighter": [
+"mediano4.png"
+]
+},
+"28": {
+"caster": [
+"enano10.png"
+],
+"explorer": [
+"enano7.png"
+],
+"fighter": [
+"enano2.png",
+"enano3.png"
+]
+},
+"30": {
+"caster": [
+"minotauro.png"
+],
+"explorer": [
+"minotauro.png"
+],
+"fighter": [
+"minotauro.png"
+]
+},
+"32": {
+"caster": [
+"reptiliano.png"
+],
+"explorer": [
+"reptiliano2.png"
+],
+"fighter": [
+"reptiliano.png",
+"reptiliano2.png"
+]
+},
+"33": {
+"caster": [
+"goblin9.png"
+],
+"explorer": [
+"goblin5.png"
+],
+"fighter": [
+"goblin4.png"
+]
+},
+"34": {
+"caster": [
+"humano46.png"
+],
+"explorer": [
+"humano43.png"
+],
+"fighter": [
+"humano38.png"
+]
+},
+"35": {
+"caster": [
+"cristalino.png"
+],
+"explorer": [
+"cristalino.png"
+],
+"fighter": [
+"cristalino.png"
+]
+},
+"36": {
+"caster": [
+"elfo3.png"
+],
+"explorer": [
+"elfo6.png"
+],
+"fighter": [
+"elfo4.png"
+]
+},
+"37": {
+"caster": [
+"ogro.png"
+],
+"explorer": [
+"ogro.png"
+],
+"fighter": [
+"ogro.png"
+]
+},
+"38": {
+"caster": [
+"minotauro.png"
+],
+"explorer": [
+"minotauro.png"
+],
+"fighter": [
+"minotauro.png"
+]
+},
+"41": {
+"caster": [
+"humano47.png"
+],
+"explorer": [
+"humano40.png"
+],
+"fighter": [
+"humano33.png"
+]
+},
+"7": {
+"caster": [
+"enano9.png",
+"enano10.png"
+],
+"explorer": [
+"enano6.png",
+"enano7.png"
+],
+"fighter": [
+"enano.png",
+"enano2.png",
+"enano3.png",
+"enano4.png"
+]
+},
+"8": {
+"caster": [
+"felido3.png"
+],
+"explorer": [
+"felido3.png"
+],
+"fighter": [
+"felido3.png"
+]
+},
+"9": {
+"caster": [
+"goblin3.png",
+"goblin9.png"
+],
+"explorer": [
+"goblin5.png",
+"goblin6.png",
+"goblin7.png",
+"goblin8.png",
+"goblin9.png"
+],
+"fighter": [
+"goblin.png",
+"goblin2.png",
+"goblin3.png",
+"goblin4.png"
+]
+}
+}

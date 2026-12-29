@@ -2,11 +2,18 @@ import * as THREE from 'three'
 import { useMemo, useLayoutEffect } from 'react'
 import { Billboard, useTexture } from '@react-three/drei'
 
-const H = 1.26
-const CARD_ASPECT = 356 / 487  // race card art is portrait
+/* Scale comes from the rulebook: "a square is understood to be one inch
+   long ... equate each square or inch to 2.5 centimeters". One world unit is
+   one square, so a 25mm round base fills exactly one square. */
+export const SQUARE_MM = 25
+const BASE_MM = 25
+const BASE_R = (BASE_MM / SQUARE_MM) / 2   // 0.5
+const BASE_THICK = 0.055
+const FIG_MM = 30                          // standee height above the base
+const FIG_H = FIG_MM / SQUARE_MM           // 1.2
+const FIG_ASPECT = 107 / 222               // extracted figure crop
 
-/* A card-art cut-out on a base, mirroring the physical standee on the table. */
-export default function Standee ({ x, z, url, tint = '#c8a870' }) {
+export default function Standee ({ x, z, url, tint = '#b9985e' }) {
   const shared = useTexture(url)
   const tex = useMemo(() => shared.clone(), [shared])
 
@@ -15,23 +22,29 @@ export default function Standee ({ x, z, url, tint = '#c8a870' }) {
     tex.anisotropy = 8
     tex.needsUpdate = true
   }, [tex])
-  // The whole card is shown rather than a crop: the artwork sits bottom-left
-  // behind the rules text, so any crop drags the text panel in with it.
 
   return (
     <group position={[x + 0.5, 0, z + 0.5]}>
-      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.015, 0]} receiveShadow>
-        <circleGeometry args={[0.40, 20]} />
-        <meshStandardMaterial color="#17151a" roughness={0.8} />
+      {/* 25mm round base */}
+      <mesh position={[0, BASE_THICK / 2, 0]} castShadow receiveShadow>
+        <cylinderGeometry args={[BASE_R, BASE_R, BASE_THICK, 28]} />
+        <meshStandardMaterial color="#201c18" roughness={0.85} />
       </mesh>
-      <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.025, 0]}>
-        <ringGeometry args={[0.33, 0.40, 20]} />
+      <mesh position={[0, BASE_THICK + 0.002, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+        <ringGeometry args={[BASE_R * 0.78, BASE_R, 28]} />
         <meshStandardMaterial color={tint} roughness={0.45} metalness={0.35} />
       </mesh>
-      <Billboard position={[0, H / 2 + 0.03, 0]}>
+
+      <Billboard position={[0, BASE_THICK + FIG_H / 2, 0]}>
         <mesh castShadow>
-          <planeGeometry args={[H * CARD_ASPECT, H]} />
-          <meshStandardMaterial map={tex} roughness={1} side={THREE.DoubleSide} />
+          <planeGeometry args={[FIG_H * FIG_ASPECT, FIG_H]} />
+          <meshStandardMaterial
+            map={tex}
+            transparent
+            alphaTest={0.12}
+            roughness={1}
+            side={THREE.DoubleSide}
+          />
         </mesh>
       </Billboard>
     </group>
