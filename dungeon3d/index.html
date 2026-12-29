@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DUN — 3D Dungeon</title>
+    <meta name="claude:search" content="A 3D view of a Dungeon Universalis tabletop dungeon. Floor tiles are photographic scans of the real printed game tiles, laid out on a grid with extruded stone walls, door openings and warm torch lighting. Drag to orbit, scroll to zoom. A companion to the DUN Generator dungeon builder.">
+    <style>
+      html,body,#root { margin:0; height:100%; background:#0b0b0d; }
+      #hud { position:fixed; left:12px; top:12px; z-index:10; color:#c8a870;
+             font:12px/1.5 ui-monospace,Menlo,Consolas,monospace; pointer-events:none;
+             text-shadow:0 1px 2px #000; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
